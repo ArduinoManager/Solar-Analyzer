@@ -16,3 +16,31 @@ MQTT Manager is a paid application. Please check the App Store listing for curre
 The **Logged Data Graph** Widget can export collected measurements to a CSV file. In this project, the file contains voltage and current measurements for the solar panel, battery, and device load.
 
 **Solar-Analyzer** processes this CSV file to calculate the battery charge balance and generate an hourly graph showing the power produced by the solar panel and consumed by the device.
+
+## How to download and install the utility
+
+To install the utility and the required libraries issue the following commands:
+
+`git clone https://github.xcom/ArduinoManager/Solar-Analyzer.git ./Solar-Analizer
+cd ./Solar-Analizer
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+`
+
+## How to run the utility
+
+To run the utility:
+
+`
+cd Solar-Analizer
+source venv/bin/activate
+python solar_analyzer.py
+`
+
+A file-selection dialog will open. Select the CSV file previously exported from MQTT Manager.
+After processing the measurements, solar_analyzer generates two files in the application folder:
+•	solar_hourly.csv – contains the hourly analysis results.
+•	solar_power.png – contains the hourly power graph.
+
+The program also displays a summary in the Terminal, including the measurement period, average power, energy produced and consumed, and the battery charge balance.
