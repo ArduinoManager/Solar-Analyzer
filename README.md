@@ -41,7 +41,8 @@ python solar_analyzer.py
 
 A file-selection dialog will open. Select the CSV file previously exported from MQTT Manager.
 After processing the measurements, solar_analyzer generates two files in the application folder:
-•	solar_hourly.csv – contains the hourly analysis results.
-•	solar_power.png – contains the hourly power graph.
+
+- solar_hourly.csv – contains the hourly analysis results.
+- solar_power.png – contains the hourly power graph.
 
 The program also displays a summary in the Terminal, including the measurement period, average power, energy produced and consumed, and the battery charge balance.
