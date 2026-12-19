@@ -21,21 +21,23 @@ The **Logged Data Graph** Widget can export collected measurements to a CSV file
 
 To install the utility and the required libraries issue the following commands:
 
-`git clone https://github.xcom/ArduinoManager/Solar-Analyzer.git ./Solar-Analizer`
-`cd ./Solar-Analizer`
-`python3 -m venv venv`
-`source venv/bin/activate`
-`pip install -r requirements.txt`
+```bash
+git clone https://github.com/ArduinoManager/Solar-Analyzer.git ./Solar-Analyzer
+cd ./Solar-Analyzer
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
 
 ## How to run the utility
 
 To run the utility:
 
-`
+```bash
 cd Solar-Analizer
 source venv/bin/activate
 python solar_analyzer.py
-`
+```
 
 A file-selection dialog will open. Select the CSV file previously exported from MQTT Manager.
 After processing the measurements, solar_analyzer generates two files in the application folder:
