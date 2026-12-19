@@ -21,12 +21,11 @@ The **Logged Data Graph** Widget can export collected measurements to a CSV file
 
 To install the utility and the required libraries issue the following commands:
 
-`git clone https://github.xcom/ArduinoManager/Solar-Analyzer.git ./Solar-Analizer
-cd ./Solar-Analizer
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-`
+`git clone https://github.xcom/ArduinoManager/Solar-Analyzer.git ./Solar-Analizer`
+`cd ./Solar-Analizer`
+`python3 -m venv venv`
+`source venv/bin/activate`
+`pip install -r requirements.txt`
 
 ## How to run the utility
 
